@@ -170,7 +170,8 @@ footer{background:#080504;padding:3.2rem 0;text-align:center;border-top:1px soli
 footer .credit{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:2}
 footer .refs{font-size:.7rem;color:rgba(185,173,154,.55);max-width:46rem;margin:1.6rem auto 0;line-height:1.7}
 footer .refs a{border-bottom:1px solid rgba(184,147,90,.4)}
-footer .back{display:inline-block;margin-top:1.2rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--brass)}
+footer .back{display:inline-block;margin-top:1rem;font-size:.65rem;letter-spacing:.12em;color:rgba(183,201,194,.42);border-bottom:0;font-weight:400}
+footer .back:hover{color:rgba(183,201,194,.7)}
 
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero img{animation:none}.scroll{animation:none}html{scroll-behavior:auto}}
 
