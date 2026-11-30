@@ -36,6 +36,7 @@ function contactInfo(){
     var dwa=$('#dockWa');dwa.hidden=false;dwa.href='https://wa.me/'+C.whatsapp;
   }
 }
+if(C.parentSite)$('#back').href=C.parentSite;
 $('#form').addEventListener('submit',function(e){
   e.preventDefault();var f=e.target,m=$('#msg');
   if(!f.nome.value.trim()||!f.contato.value.trim()){m.textContent=lang==='en'?'Please fill in name and contact.':'Preencha nome e contato.';return}
